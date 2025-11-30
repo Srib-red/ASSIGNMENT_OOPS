@@ -72,6 +72,10 @@ int main() {
     // Create a SportsPerson object
     SportsPerson sp("Virat Kohli", 35, "Cricket", 1, "India");
     sp.display(); // Display all information
+    cout<<"##############################"<<endl;
+    sp.Person::display();
+    cout<<"##############################"<<endl;
+    sp.Athlete::display();
 
     return 0;
 }

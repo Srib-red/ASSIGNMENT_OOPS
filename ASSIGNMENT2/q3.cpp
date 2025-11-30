@@ -1,11 +1,8 @@
 #include <iostream>
 using namespace std;
-
-// Q3. Demonstrate single inheritance
-// Base class: Shape
-// Derived class: Rectangle
-// Includes methods to calculate area and perimeter
-
+// Write a program to demonstrate single inheritance. Create a base class Shape 
+// and a derived class Rectangle. Include methods to calculate area and 
+// perimeter.
 // Base class
 class Shape
 {
